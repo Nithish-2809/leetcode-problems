@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Nithish-2809/leetcode-problems/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Nithish-2809/leetcode-problems/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Nithish-2809/leetcode-problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Nithish-2809/leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Nithish-2809/leetcode-problems/tree/master/0368-largest-divisible-subset) |
 | [0384-shuffle-an-array](https://github.com/Nithish-2809/leetcode-problems/tree/master/0384-shuffle-an-array) |
 | [0396-rotate-function](https://github.com/Nithish-2809/leetcode-problems/tree/master/0396-rotate-function) |
@@ -1544,4 +1545,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nithish-2809/leetcode-problems/tree/master/0124-binary-tree-maximum-path-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nithish-2809/leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
